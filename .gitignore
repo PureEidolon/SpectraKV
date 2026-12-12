@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.env
+.env.*
+*.log
+*.bin
+*.safetensors
+*.pt
+*.pth
+models/
+datasets/
+results/
+logs/
+[Tt][Ee][Mm][Pp]/
+\[TEMP\]*

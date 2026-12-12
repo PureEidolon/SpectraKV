@@ -1,0 +1,13 @@
+# Install CUDA-enabled PyTorch and a matching FlashAttention build first.
+transformers==4.46.0
+accelerate==1.13.0
+bitsandbytes==0.49.2
+numpy
+tqdm
+matplotlib
+sentencepiece
+protobuf
+# LongBench evaluation dependencies
+jieba
+fuzzywuzzy
+rouge
